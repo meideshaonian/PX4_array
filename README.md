@@ -76,6 +76,28 @@ make px4_sitl
 > [!NOTE]
 > See the [Development Guide](https://docs.px4.io/main/en/development/development.html) for toolchain setup and build options.
 
+## Fork Notes (PX4_array)
+
+This fork publishes custom work on branch `develop/array`.
+
+### Clone Without Path/Submodule Errors
+
+Use a short local path and initialize all submodules:
+
+```powershell
+git config --global core.longpaths true
+git clone --recursive https://github.com/meideshaonian/PX4_array.git C:\src\PX4_array
+cd C:\src\PX4_array
+git submodule sync --recursive
+git submodule update --init --recursive
+```
+
+### Environment Tips
+
+- Windows: keep the repo in a short local path like `C:\src\PX4_array` (avoid OneDrive/network paths).
+- WSL: prefer cloning inside the Linux filesystem (`/home/<user>/code/PX4_array`) instead of `/mnt/c/...`.
+- If you already cloned without `--recursive`, run `git submodule update --init --recursive` once.
+
 ## Documentation & Resources
 
 | Resource | Description |
