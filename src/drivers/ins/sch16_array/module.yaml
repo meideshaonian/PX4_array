@@ -1,0 +1,20 @@
+module_name: SCH16 Array
+
+serial_config:
+    - command: sch16_array start -d ${SERIAL_DEV}
+      port_config_param:
+        name: SENS_SCH16A_CFG
+        group: Sensors
+
+parameters:
+    - group: Sensors
+      definitions:
+
+        SCH16A_BAUD:
+            description:
+                short: SCH16 array UART baudrate
+                long: Baudrate used by the sch16_array serial driver.
+            type: int32
+            min: 9600
+            max: 3000000
+            default: 921600

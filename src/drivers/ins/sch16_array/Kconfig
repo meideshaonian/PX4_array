@@ -1,0 +1,5 @@
+menuconfig DRIVERS_INS_SCH16_ARRAY
+	bool "sch16_array"
+	default n
+	---help---
+		Enable support for SCH16 array UART driver

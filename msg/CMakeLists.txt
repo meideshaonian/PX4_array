@@ -212,6 +212,7 @@ set(msg_files
 	SensorTemp.msg
 	SensorUwb.msg
 	SensorAirflow.msg
+	Sch16ArrayRaw.msg
 	SystemPower.msg
 	TakeoffStatus.msg
 	TaskStackInfo.msg
